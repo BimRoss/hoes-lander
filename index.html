@@ -3,13 +3,40 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Hoes on Boats — Yacht Week Croatia, August 2026</title>
-<meta name="description" content="Twelve friends. One 52-foot catamaran. The Adriatic in August. Yacht Week Croatia 2026 — and a 70th birthday for Dad." />
+<title>hoes — makeacompany.ai</title>
+<meta name="description" content="Hoes on Boats — twelve friends, one 52-foot catamaran, Yacht Week Croatia August 2026. Split → Hvar → Vis → Šolta → Split, and a 70th birthday for Dad." />
 <meta name="theme-color" content="#0a3d5c" />
-<meta property="og:title" content="Hoes on Boats — Yacht Week Croatia, August 2026" />
-<meta property="og:description" content="Twelve of us. One 52-foot catamaran. Split → Hvar → Vis → Šolta → Split. And a 70th birthday for Dad." />
+<meta property="og:title" content="hoes — makeacompany.ai" />
+<meta property="og:description" content="Hoes on Boats — twelve friends, one 52-foot catamaran, Yacht Week Croatia August 2026. Split → Hvar → Vis → Šolta → Split, and a 70th birthday for Dad." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://hoes.makeacompany.ai" />
+<link rel="canonical" href="https://hoes.makeacompany.ai" />
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-29N1GMQ3NE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-29N1GMQ3NE');
+
+  // Synthetic health event: one non-interaction ping per browser session.
+  try {
+    var gaHealthKey = 'ga_health_ping_sent';
+    if (!sessionStorage.getItem(gaHealthKey)) {
+      var gaDebug = window.location.search.indexOf('ga_debug=1') !== -1;
+      gtag('event', 'ga_health_ping', {
+        event_category: 'observability',
+        event_label: 'frontend_boot',
+        non_interaction: true,
+        debug_mode: gaDebug
+      });
+      sessionStorage.setItem(gaHealthKey, '1');
+    }
+  } catch (err) {
+    // Ignore storage restrictions in private/locked-down browser contexts.
+  }
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,300;9..144,0,400;9..144,0,500;9..144,0,600;9..144,0,700;9..144,1,400;9..144,1,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
